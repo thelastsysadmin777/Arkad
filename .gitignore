@@ -1,28 +1,22 @@
 # Compiled executables
-# Скомпилированные исполняемые файлы
 tracker
 tests
 a.out
 
 # Object files
-# Объектные файлы
 *.o
 
 # Database credentials
-# Учётные данные базы данных
 .my.cnf
 .env
 
 # Database backups
-# Резервные копии базы данных
 backup.sql
 *.sql.gz
 
 # Log files
-# Файлы журналов
 *.log
 
 # Editor files
-# Файлы редактора
 .vscode/
 *.swp
