@@ -7,6 +7,14 @@
 
 
 /*
+ * FUNCTION: Banner
+ *
+ * Purpose: displays the programs banner
+ */
+
+
+
+/*
  * FUNCTION: execute
  *
  * Purpose:
